@@ -1,0 +1,23 @@
+{
+  "name": "chemflow",
+  "version": "4.3.0",
+  "private": true,
+  "description": "ChemFlow offline process simulator",
+  "author": "ChemFlow",
+  "license": "MIT",
+  "scripts": {
+    "dev": "tauri dev",
+    "build": "tauri build",
+    "build:debug": "tauri build --debug",
+    "check": "cargo check --manifest-path src-tauri/Cargo.toml",
+    "test": "cargo test --manifest-path src-tauri/Cargo.toml",
+    "test:live": "node scripts/live-calculation-qa.cjs",
+    "verify:ui": "node scripts/verify-ui.cjs",
+    "test:ui": "npx playwright test tests-ui/ui-smoke.spec.js"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@tauri-apps/cli": "^2",
+    "three": "^0.149.0"
+  }
+}

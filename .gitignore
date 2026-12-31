@@ -1,0 +1,45 @@
+﻿# Dependencies
+node_modules/
+target/
+dist/
+
+# Build outputs
+release/
+*.exe
+*.msi
+*.dmg
+*.appimage
+*.deb
+*.rpm
+*.zip
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Local DB (user data - do not commit)
+chemflow.db
+ChemFlow Projects/
+
+# Test artifacts
+test-results/
+playwright-report/
+playwright/.cache/
+
+# Tauri generated
+src-tauri/target/
+src-tauri/gen/
+
+# Environment
+.env
+.env.local
